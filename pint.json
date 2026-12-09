@@ -1,0 +1,9 @@
+{
+    "preset": "laravel",
+    "exclude": [
+        "legacy",
+        "storage",
+        "vendor",
+        "node_modules"
+    ]
+}
