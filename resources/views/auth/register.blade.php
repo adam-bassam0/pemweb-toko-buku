@@ -8,7 +8,7 @@
             <div class="card border-0 shadow-lg rounded-4 overflow-hidden bg-white">
                 <div class="card-body p-4 p-md-5">
                     <div class="text-center mb-4">
-                        <div class="brand-icon-box mx-auto mb-3" style="width: 48px; height: 48px; font-size: 1.3rem; background: linear-gradient(135deg, #10b981 0%, #059669 100%);">
+                        <div class="brand-icon-box mx-auto mb-3" style="width: 48px; height: 48px; font-size: 1.3rem;">
                             <i class="bi bi-person-plus-fill"></i>
                         </div>
                         <h4 class="fw-bold text-slate-900 mb-1">Buat Akun Baru</h4>

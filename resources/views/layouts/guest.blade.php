@@ -9,8 +9,8 @@
     <link href="{{ asset('assets/css/style.css') }}" rel="stylesheet">
     @stack('styles')
 </head>
-<body class="d-flex flex-column min-vh-100" style="background: linear-gradient(135deg, #f8fafc 0%, #e2e8f0 100%);">
-    <header class="py-3 px-4 border-bottom bg-white shadow-xs">
+<body class="d-flex flex-column min-vh-100 guest-shell">
+    <header class="py-3 px-4 border-bottom bg-white shadow-xs guest-header">
         <div class="container d-flex justify-content-between align-items-center">
             <a class="navbar-brand text-dark" href="{{ route('catalog') }}">
                 <span class="brand-icon-box">
