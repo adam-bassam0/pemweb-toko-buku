@@ -31,7 +31,7 @@
                         <div class="d-inline-flex align-items-center justify-content-center rounded-circle bg-light border text-muted fw-bold mb-1" style="width: 36px; height: 36px;">3</div>
                         <div class="small text-muted">Pembayaran</div>
                     </div>
-                    <div class="position-absolute w-100 top-50 start-0 translate-middle-y" style="height: 2px; background: #e2e8f0; z-index: 1;">
+                    <div class="position-absolute w-100 top-50 start-0 translate-middle-y" style="height: 2px; background: var(--oat-silk); z-index: 1;">
                         <div style="width: 50%; height: 100%; background: var(--primary);"></div>
                     </div>
                 </div>

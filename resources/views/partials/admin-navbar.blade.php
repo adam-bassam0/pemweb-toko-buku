@@ -5,7 +5,7 @@
 <nav class="navbar navbar-expand-lg navbar-dark navbar-custom sticky-top">
     <div class="container">
         <a class="navbar-brand" href="{{ route('admin.books.index') }}">
-            <span class="brand-icon-box" style="background: linear-gradient(135deg, #f59e0b 0%, #d97706 100%);">
+            <span class="brand-icon-box">
                 <i class="bi bi-shield-lock-fill"></i>
             </span>
             <span class="fw-bold">BukuKu</span>

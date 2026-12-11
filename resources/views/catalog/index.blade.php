@@ -55,7 +55,7 @@
     <section class="trust-bar d-none d-md-block">
         <div class="container">
             <div class="row g-4 justify-content-between">
-                <div class="col-md-3">
+                <div class="col-sm-6 col-lg-3">
                     <div class="trust-item">
                         <div class="trust-icon"><i class="bi bi-book"></i></div>
                         <div class="trust-text">
@@ -64,7 +64,7 @@
                         </div>
                     </div>
                 </div>
-                <div class="col-md-3">
+                <div class="col-sm-6 col-lg-3">
                     <div class="trust-item">
                         <div class="trust-icon"><i class="bi bi-lightning-charge"></i></div>
                         <div class="trust-text">
@@ -73,7 +73,7 @@
                         </div>
                     </div>
                 </div>
-                <div class="col-md-3">
+                <div class="col-sm-6 col-lg-3">
                     <div class="trust-item">
                         <div class="trust-icon"><i class="bi bi-qr-code-scan"></i></div>
                         <div class="trust-text">
@@ -82,7 +82,7 @@
                         </div>
                     </div>
                 </div>
-                <div class="col-md-3">
+                <div class="col-sm-6 col-lg-3">
                     <div class="trust-item">
                         <div class="trust-icon"><i class="bi bi-shield-check"></i></div>
                         <div class="trust-text">
@@ -322,7 +322,7 @@
         @endif
 
         <section class="mt-5 pt-4">
-            <div class="card border-0 rounded-4 overflow-hidden shadow-sm" style="background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%); color: #ffffff;">
+            <div class="card border-0 rounded-4 overflow-hidden shadow-sm cta-club">
                 <div class="card-body p-4 p-md-5">
                     <div class="row align-items-center g-4">
                         <div class="col-lg-7">
@@ -353,7 +353,7 @@
             <div class="row g-3">
                 @foreach ([
                     ['text' => 'Buku sampai hanya dalam 1 hari! Pengemasan bubble wrap-nya sangat tebal dan buku dalam kondisi segel rapat 100% original.', 'initial' => 'RS', 'name' => 'Rina S.', 'city' => 'Bandung', 'color' => 'primary'],
-                    ['text' => 'Koleksinya sangat lengkap, dari komik One Piece sampai novel klasik Buru karya Pramoedya ada semua. Web-nya juga sangat responsif dan enteng.', 'initial' => 'DP', 'name' => 'Dimas Pratama', 'city' => 'Jakarta', 'color' => 'success'],
+                    ['text' => 'Koleksinya sangat lengkap, dari komik One Piece sampai novel klasik Buru karya Pramoedya ada semua. Web-nya juga sangat responsif dan enteng.', 'initial' => 'DP', 'name' => 'Dimas Pratama', 'city' => 'Jakarta', 'color' => 'info'],
                     ['text' => 'Sistem checkout dan bayar pakai QRIS cepat banget. Tinggal scan langsung lunas tanpa konfirmasi manual berbelit-belit. Sangat direkomendasikan!', 'initial' => 'FM', 'name' => 'Farhan M.', 'city' => 'Surabaya', 'color' => 'warning'],
                 ] as $testimoni)
                     <div class="col-md-4">
